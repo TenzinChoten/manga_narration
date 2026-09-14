@@ -1,0 +1,1 @@
+"""Manga Narrator application package."""
