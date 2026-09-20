@@ -1,4 +1,5 @@
-"""Project API endpoints."""
+import asyncio
+import logging
 
 from fastapi import APIRouter, Depends, HTTPException, status
 from sqlalchemy import func, select
@@ -7,7 +8,16 @@ from sqlalchemy.ext.asyncio import AsyncSession
 from app.db.session import get_db_session
 from app.models.chapter import Chapter
 from app.models.project import Project
-from app.schemas.project import ProjectCreate, ProjectResponse, ProjectSummaryResponse
+from app.schemas.project import (
+    ProjectCreate,
+    ProjectResponse,
+    ProjectSummaryResponse,
+    ProjectUpdate,
+)
+from app.services.dependencies import get_storage_backend
+from app.services.storage.base import StorageBackend
+
+logger = logging.getLogger(__name__)
 
 router = APIRouter(prefix="/projects", tags=["projects"])
 
@@ -88,3 +98,68 @@ async def get_project(
         updated_at=project.updated_at,
         chapter_count=chapter_count,
     )
+
+
+@router.patch("/{project_id}", response_model=ProjectSummaryResponse)
+async def update_project(
+    project_id: int,
+    payload: ProjectUpdate,
+    session: AsyncSession = Depends(get_db_session),
+) -> ProjectSummaryResponse:
+    """Update an existing project's name or description."""
+    project = await session.get(Project, project_id)
+    if project is None:
+        raise HTTPException(
+            status_code=status.HTTP_404_NOT_FOUND,
+            detail=f"Project {project_id} not found",
+        )
+
+    update_data = payload.model_dump(exclude_unset=True)
+    if update_data:
+        for field, value in update_data.items():
+            setattr(project, field, value)
+        await session.commit()
+        await session.refresh(project)
+
+    count_result = await session.execute(
+        select(func.count(Chapter.id)).where(Chapter.project_id == project_id)
+    )
+    chapter_count = count_result.scalar_one()
+
+    return ProjectSummaryResponse(
+        id=project.id,
+        name=project.name,
+        description=project.description,
+        created_at=project.created_at,
+        updated_at=project.updated_at,
+        chapter_count=chapter_count,
+    )
+
+
+@router.delete("/{project_id}", status_code=status.HTTP_204_NO_CONTENT)
+async def delete_project(
+    project_id: int,
+    session: AsyncSession = Depends(get_db_session),
+    storage: StorageBackend = Depends(get_storage_backend),
+) -> None:
+    """Delete a project, its cascaded database records, and stored files."""
+    project = await session.get(Project, project_id)
+    if project is None:
+        raise HTTPException(
+            status_code=status.HTTP_404_NOT_FOUND,
+            detail=f"Project {project_id} not found",
+        )
+
+    await session.delete(project)
+    await session.commit()
+
+    project_directory = f"projects/{project_id}"
+    try:
+        await asyncio.to_thread(storage.delete_directory, project_directory)
+    except Exception as exc:
+        logger.warning(
+            "Failed to delete storage directory %s for project %s: %s",
+            project_directory,
+            project_id,
+            exc,
+        )

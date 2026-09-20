@@ -1,0 +1,588 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.12.13, pytest-8.4.2, pluggy-1.6.0 -- /Users/choten/Documents/p/manga_narrator/.venv/bin/python3.12
+cachedir: .pytest_cache
+rootdir: /Users/choten/Documents/p/manga_narrator
+configfile: pytest.ini
+plugins: asyncio-0.26.0, anyio-4.15.1
+asyncio: mode=Mode.AUTO, asyncio_default_fixture_loop_scope=function, asyncio_default_test_loop_scope=function
+collecting ... collected 1 item
+
+tests/test_paddleocr_integration.py::test_paddleocr_real_image INFO  [alembic.runtime.migration] Context impl PostgresqlImpl.
+INFO  [alembic.runtime.migration] Will assume transactional DDL.
+
+============================================================
+Image:
+  path: storage/projects/3/chapters/2/pages/003.webp
+  width: 800
+  height: 16000
+  format: WEBP
+  size: 891,602 bytes
+  MIME: image/webp
+============================================================
+
+OCR blocks (54 detected in 13.81s):
+
+  [0]
+  text: "I'VE LIKED GAMES EVER"
+  confidence: 0.9998
+  normalized_box:
+    x: 0.1138
+    y: 0.0470
+    width: 0.7662
+    height: 0.0053
+
+  [1]
+  text: "SINCE I WAS YOUNG."
+  confidence: 1.0000
+  normalized_box:
+    x: 0.1462
+    y: 0.0520
+    width: 0.6975
+    height: 0.0050
+
+  [2]
+  text: "盟O"
+  confidence: 0.8133
+  normalized_box:
+    x: 0.1737
+    y: 0.0754
+    width: 0.1375
+    height: 0.0083
+
+  [3]
+  text: "目88：0"
+  confidence: 0.7491
+  normalized_box:
+    x: 0.2225
+    y: 0.1029
+    width: 0.1800
+    height: 0.0034
+
+  [4]
+  text: "I WAS ALWAYS IN THE"
+  confidence: 0.9993
+  normalized_box:
+    x: 0.1725
+    y: 0.1415
+    width: 0.4475
+    height: 0.0032
+
+  [5]
+  text: "HOSPITAL, SO I NATURALLY"
+  confidence: 0.9984
+  normalized_box:
+    x: 0.1150
+    y: 0.1440
+    width: 0.5463
+    height: 0.0032
+
+  [6]
+  text: "WAS ALSO ALWAYS"
+  confidence: 0.9973
+  normalized_box:
+    x: 0.2025
+    y: 0.1475
+    width: 0.3812
+    height: 0.0027
+
+  [7]
+  text: "PLAYING GAMES,"
+  confidence: 0.9882
+  normalized_box:
+    x: 0.2188
+    y: 0.1502
+    width: 0.3438
+    height: 0.0027
+
+  [8]
+  text: "GAMES BECAME"
+  confidence: 0.9985
+  normalized_box:
+    x: 0.4900
+    y: 0.1605
+    width: 0.3700
+    height: 0.0035
+
+  [9]
+  text: "A MAJOR PART OF"
+  confidence: 0.9999
+  normalized_box:
+    x: 0.4425
+    y: 0.1638
+    width: 0.4537
+    height: 0.0035
+
+  [10]
+  text: "MY LIFE."
+  confidence: 0.9993
+  normalized_box:
+    x: 0.5725
+    y: 0.1670
+    width: 0.2037
+    height: 0.0037
+
+  [11]
+  text: "H"
+  confidence: 0.5035
+  normalized_box:
+    x: 0.4100
+    y: 0.2135
+    width: 0.2625
+    height: 0.0098
+
+  [12]
+  text: "AH,"
+  confidence: 0.9857
+  normalized_box:
+    x: 0.2112
+    y: 0.3026
+    width: 0.1975
+    height: 0.0067
+
+  [13]
+  text: "W弓H"
+  confidence: 0.3215
+  normalized_box:
+    x: 0.6150
+    y: 0.3043
+    width: 0.3488
+    height: 0.0185
+
+  [14]
+  text: "FU-!!"
+  confidence: 0.9962
+  normalized_box:
+    x: 0.1825
+    y: 0.3078
+    width: 0.2700
+    height: 0.0055
+
+  [15]
+  text: "GAME"
+  confidence: 1.0000
+  normalized_box:
+    x: 0.4813
+    y: 0.3198
+    width: 0.2362
+    height: 0.0079
+
+  [16]
+  text: "OVER"
+  confidence: 0.9986
+  normalized_box:
+    x: 0.6175
+    y: 0.3228
+    width: 0.2125
+    height: 0.0070
+
+  [17]
+  text: "playagain?"
+  confidence: 0.9997
+  normalized_box:
+    x: 0.6438
+    y: 0.3300
+    width: 0.1212
+    height: 0.0039
+
+  [18]
+  text: "HAA"
+  confidence: 1.0000
+  normalized_box:
+    x: 0.6038
+    y: 0.3535
+    width: 0.2662
+    height: 0.0085
+
+  [19]
+  text: "HOW'S THE"
+  confidence: 0.9998
+  normalized_box:
+    x: 0.2025
+    y: 0.4250
+    width: 0.2762
+    height: 0.0027
+
+  [20]
+  text: "AI SO STUPID? WHY"
+  confidence: 0.9999
+  normalized_box:
+    x: 0.0938
+    y: 0.4278
+    width: 0.5000
+    height: 0.0032
+
+  [21]
+  text: "WOULD YOU HEAL"
+  confidence: 0.9997
+  normalized_box:
+    x: 0.1200
+    y: 0.4303
+    width: 0.4375
+    height: 0.0037
+
+  [22]
+  text: "HIM INSTEAD?"
+  confidence: 0.9999
+  normalized_box:
+    x: 0.1725
+    y: 0.4338
+    width: 0.3375
+    height: 0.0027
+
+  [23]
+  text: "BUT IT'S A GIVEN THAT"
+  confidence: 0.9871
+  normalized_box:
+    x: 0.2338
+    y: 0.4575
+    width: 0.5312
+    height: 0.0035
+
+  [24]
+  text: "YOU'LL GROW TIRED OF"
+  confidence: 1.0000
+  normalized_box:
+    x: 0.2238
+    y: 0.4607
+    width: 0.5575
+    height: 0.0035
+
+  [25]
+  text: "SOMETHING IF YOU DO"
+  confidence: 0.9997
+  normalized_box:
+    x: 0.2288
+    y: 0.4640
+    width: 0.5475
+    height: 0.0035
+
+  [26]
+  text: "IT FOR TOO LONG."
+  confidence: 0.9982
+  normalized_box:
+    x: 0.2712
+    y: 0.4675
+    width: 0.4475
+    height: 0.0035
+
+  [27]
+  text: "阜"
+  confidence: 0.8436
+  normalized_box:
+    x: 0.1562
+    y: 0.5312
+    width: 0.1975
+    height: 0.0123
+
+  [28]
+  text: "SCREW"
+  confidence: 1.0000
+  normalized_box:
+    x: 0.3700
+    y: 0.5487
+    width: 0.2963
+    height: 0.0053
+
+  [29]
+  text: "THIS."
+  confidence: 1.0000
+  normalized_box:
+    x: 0.4113
+    y: 0.5540
+    width: 0.2087
+    height: 0.0045
+
+  [30]
+  text: "ONE DAY, IT WAS JUST NOT"
+  confidence: 0.9902
+  normalized_box:
+    x: 0.0838
+    y: 0.6262
+    width: 0.8325
+    height: 0.0035
+
+  [31]
+  text: "AS FUN AS THE OLD DAYS TO"
+  confidence: 0.9857
+  normalized_box:
+    x: 0.0575
+    y: 0.6302
+    width: 0.8850
+    height: 0.0043
+
+  [32]
+  text: "PLAY GAMES ANYMORE."
+  confidence: 1.0000
+  normalized_box:
+    x: 0.1462
+    y: 0.6348
+    width: 0.6975
+    height: 0.0043
+
+  [33]
+  text: "AOS"
+  confidence: 0.9997
+  normalized_box:
+    x: 0.4113
+    y: 0.6830
+    width: 0.1613
+    height: 0.0047
+
+  [34]
+  text: "RPG"
+  confidence: 1.0000
+  normalized_box:
+    x: 0.6875
+    y: 0.7510
+    width: 0.1663
+    height: 0.0047
+
+  [35]
+  text: "02 005 000"
+  confidence: 0.9948
+  normalized_box:
+    x: 0.4850
+    y: 0.7880
+    width: 0.2075
+    height: 0.0018
+
+  [36]
+  text: "FPS"
+  confidence: 1.0000
+  normalized_box:
+    x: 0.2137
+    y: 0.7897
+    width: 0.1512
+    height: 0.0047
+
+  [37]
+  text: "ASURASCANS.COM"
+  confidence: 0.9999
+  normalized_box:
+    x: 0.7288
+    y: 0.8250
+    width: 0.2300
+    height: 0.0025
+
+  [38]
+  text: "IT DIDN'T MATTER WHICH"
+  confidence: 0.9911
+  normalized_box:
+    x: 0.1725
+    y: 0.8385
+    width: 0.6500
+    height: 0.0035
+
+  [39]
+  text: "GENRE OF GAME I PLAYED. THE"
+  confidence: 0.9993
+  normalized_box:
+    x: 0.0788
+    y: 0.8425
+    width: 0.8375
+    height: 0.0035
+
+  [40]
+  text: "ISSUE WAS THAT EVERY GAME"
+  confidence: 0.9999
+  normalized_box:
+    x: 0.0938
+    y: 0.8462
+    width: 0.8125
+    height: 0.0043
+
+  [41]
+  text: "THAT CAME OUT EACH YEAR"
+  confidence: 0.9997
+  normalized_box:
+    x: 0.1300
+    y: 0.8508
+    width: 0.7450
+    height: 0.0035
+
+  [42]
+  text: "WAS"
+  confidence: 0.9999
+  normalized_box:
+    x: 0.3750
+    y: 0.8888
+    width: 0.2450
+    height: 0.0080
+
+  [43]
+  text: "COMPLETELY SHIT."
+  confidence: 1.0000
+  normalized_box:
+    x: 0.0725
+    y: 0.8965
+    width: 0.8500
+    height: 0.0067
+
+  [44]
+  text: "THE STORY"
+  confidence: 1.0000
+  normalized_box:
+    x: 0.3962
+    y: 0.9485
+    width: 0.2137
+    height: 0.0027
+
+  [45]
+  text: "AND WORLDBUILDING"
+  confidence: 0.9998
+  normalized_box:
+    x: 0.2863
+    y: 0.9510
+    width: 0.4425
+    height: 0.0032
+
+  [46]
+  text: "WERE ALL SIMILAR AND"
+  confidence: 0.9999
+  normalized_box:
+    x: 0.2712
+    y: 0.9537
+    width: 0.4738
+    height: 0.0035
+
+  [47]
+  text: "STEREOTYPICAL"
+  confidence: 0.9988
+  normalized_box:
+    x: 0.3337
+    y: 0.9570
+    width: 0.3225
+    height: 0.0027
+
+  [48]
+  text: "ISN'T *** COPYING ###?"
+  confidence: 0.9913
+  normalized_box:
+    x: 0.2112
+    y: 0.9684
+    width: 0.5038
+    height: 0.0051
+
+  [49]
+  text: "TT"
+  confidence: 0.5854
+  normalized_box:
+    x: 0.2025
+    y: 0.9764
+    width: 0.4750
+    height: 0.0036
+
+  [50]
+  text: "YJUSTET"
+  confidence: 0.7074
+  normalized_box:
+    x: 0.1975
+    y: 0.9802
+    width: 0.3812
+    height: 0.0032
+
+  [51]
+  text: "ISNT THIS COPYING?"
+  confidence: 0.9955
+  normalized_box:
+    x: 0.2025
+    y: 0.9832
+    width: 0.1512
+    height: 0.0018
+
+  [52]
+  text: "0"
+  confidence: 0.9921
+  normalized_box:
+    x: 0.5725
+    y: 0.9895
+    width: 0.0575
+    height: 0.0018
+
+  [53]
+  text: "NEWEST OLDEST"
+  confidence: 0.9996
+  normalized_box:
+    x: 0.1512
+    y: 0.9952
+    width: 0.1087
+    height: 0.0020
+
+full_text (717 chars):
+----------------------------------------
+I'VE LIKED GAMES EVER
+SINCE I WAS YOUNG.
+盟O
+目88：0
+I WAS ALWAYS IN THE
+HOSPITAL, SO I NATURALLY
+WAS ALSO ALWAYS
+PLAYING GAMES,
+GAMES BECAME
+A MAJOR PART OF
+MY LIFE.
+H
+AH,
+W弓H
+FU-!!
+GAME
+OVER
+playagain?
+HAA
+HOW'S THE
+AI SO STUPID? WHY
+WOULD YOU HEAL
+HIM INSTEAD?
+BUT IT'S A GIVEN THAT
+YOU'LL GROW TIRED OF
+SOMETHING IF YOU DO
+IT FOR TOO LONG.
+阜
+SCREW
+THIS.
+ONE DAY, IT WAS JUST NOT
+AS FUN AS THE OLD DAYS TO
+PLAY GAMES ANYMORE.
+AOS
+RPG
+02 005 000
+FPS
+ASURASCANS.COM
+IT DIDN'T MATTER WHICH
+GENRE OF GAME I PLAYED. THE
+ISSUE WAS THAT EVERY GAME
+THAT CAME OUT EACH YEAR
+WAS
+COMPLETELY SHIT.
+THE STORY
+AND WORLDBUILDING
+WERE ALL SIMILAR AND
+STEREOTYPICAL
+ISN'T *** COPYING ###?
+TT
+YJUSTET
+ISNT THIS COPYING?
+0
+NEWEST OLDEST
+============================================================
+PASSED
+
+=============================== warnings summary ===============================
+.venv/lib/python3.12/site-packages/fastapi/testclient.py:1
+  /Users/choten/Documents/p/manga_narrator/.venv/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+.venv/lib/python3.12/site-packages/starlette/testclient.py:53
+  /Users/choten/Documents/p/manga_narrator/.venv/lib/python3.12/site-packages/starlette/testclient.py:53: DeprecationWarning: The anyio.abc.BlockingPortal alias is deprecated, use anyio.from_thread.BlockingPortal instead.
+    _PortalFactoryType = Callable[[], AbstractContextManager[anyio.abc.BlockingPortal]]
+
+tests/test_paddleocr_integration.py::test_paddleocr_real_image
+  /Users/choten/Documents/p/manga_narrator/.venv/lib/python3.12/site-packages/alembic/config.py:604: DeprecationWarning: No path_separator found in configuration; falling back to legacy splitting on spaces, commas, and colons for prepend_sys_path.  Consider adding path_separator=os to Alembic config.
+    util.warn_deprecated(
+
+tests/test_paddleocr_integration.py::test_paddleocr_real_image
+  /Users/choten/Documents/p/manga_narrator/.venv/lib/python3.12/site-packages/paddle/utils/cpp_extension/extension_utils.py:718: UserWarning: No ccache found. Please be aware that recompiling all source files may be required. You can download and install ccache from: https://github.com/ccache/ccache/blob/master/doc/INSTALL.md
+    warnings.warn(warning_message)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 1 passed, 4 warnings in 15.31s ========================

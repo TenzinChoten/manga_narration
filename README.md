@@ -84,11 +84,43 @@ Interactive API docs: http://localhost:8000/docs
 
 ## Running Tests
 
-Tests do not require a running PostgreSQL instance for the health check:
+```bash
+# Normal test suite (mock providers, no model download, fast):
+pytest
+
+# Only run integration tests (requires paddlepaddle + paddleocr installed):
+pytest tests/test_paddleocr_integration.py -m integration -v -s
+
+# Use a custom image for the OCR integration test:
+OCR_TEST_IMAGE=/path/to/page.jpg pytest tests/test_paddleocr_integration.py -m integration -v -s
+```
+
+## OCR Providers
+
+| Provider | Key | Requirements | Notes |
+|----------|-----|-------------|-------|
+| Mock | `mock` (default) | None | Deterministic fake result; safe for tests |
+| PaddleOCR | `paddleocr` | `paddlepaddle`, `paddleocr` | Local CPU; English manga/manhua |
+
+### Switching to PaddleOCR
+
+1. Install the dependencies (CPU-only):
 
 ```bash
-pytest
+# Install PaddlePaddle from the Paddle package index
+pip install paddlepaddle==3.2.0 -i https://www.paddlepaddle.org.cn/packages/stable/cpu/
+# Then install PaddleOCR from PyPI
+pip install "paddleocr>=3.7.0,<4.0.0"
 ```
+
+2. Set `OCR_PROVIDER=paddleocr` in your `.env` file.
+
+3. On first use PaddleOCR will download English model weights to `~/.paddleocr/`. No API key or GPU required.
+
+### Switching back to Mock
+
+Set (or unset) `OCR_PROVIDER=mock` in `.env`.
+
 
 ## Project Structure
 

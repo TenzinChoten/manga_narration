@@ -2,8 +2,15 @@
 
 import { useEffect, useState } from "react";
 import { ApiError } from "@/lib/api/client";
-import { createProject, listProjects } from "@/lib/api/projects";
+import {
+  createProject,
+  deleteProject,
+  listProjects,
+  updateProject,
+} from "@/lib/api/projects";
 import type { Project } from "@/lib/types";
+import { DeleteProjectConfirmDialog } from "./DeleteProjectConfirmDialog";
+import { EditProjectDialog } from "./EditProjectDialog";
 import { ProjectCard } from "./ProjectCard";
 
 export function ProjectList() {
@@ -12,6 +19,10 @@ export function ProjectList() {
   const [error, setError] = useState<string | null>(null);
   const [name, setName] = useState("");
   const [creating, setCreating] = useState(false);
+
+  const [editingProject, setEditingProject] = useState<Project | null>(null);
+  const [deletingProject, setDeletingProject] = useState<Project | null>(null);
+  const [actionBusy, setActionBusy] = useState(false);
 
   useEffect(() => {
     let active = true;
@@ -65,6 +76,50 @@ export function ProjectList() {
     }
   }
 
+  async function handleSaveName(newName: string) {
+    if (!editingProject) {
+      return;
+    }
+
+    setActionBusy(true);
+    try {
+      const updated = await updateProject(editingProject.id, { name: newName });
+      setProjects((current) =>
+        current.map((p) => (p.id === updated.id ? { ...p, name: updated.name } : p)),
+      );
+      setEditingProject(null);
+      setError(null);
+    } catch (err) {
+      setError(
+        err instanceof ApiError ? err.message : "Unable to update project.",
+      );
+    } finally {
+      setActionBusy(false);
+    }
+  }
+
+  async function handleConfirmDelete() {
+    if (!deletingProject) {
+      return;
+    }
+
+    setActionBusy(true);
+    try {
+      await deleteProject(deletingProject.id);
+      setProjects((current) =>
+        current.filter((p) => p.id !== deletingProject.id),
+      );
+      setDeletingProject(null);
+      setError(null);
+    } catch (err) {
+      setError(
+        err instanceof ApiError ? err.message : "Unable to delete project.",
+      );
+    } finally {
+      setActionBusy(false);
+    }
+  }
+
   return (
     <div className="space-y-8">
       <div>
@@ -90,7 +145,12 @@ export function ProjectList() {
 
       <div className="grid gap-3">
         {projects.map((project) => (
-          <ProjectCard key={project.id} project={project} />
+          <ProjectCard
+            key={project.id}
+            project={project}
+            onRename={(p) => setEditingProject(p)}
+            onDelete={(p) => setDeletingProject(p)}
+          />
         ))}
       </div>
 
@@ -118,6 +178,23 @@ export function ProjectList() {
           </button>
         </div>
       </form>
+
+      <EditProjectDialog
+        open={editingProject !== null}
+        initialName={editingProject?.name ?? ""}
+        busy={actionBusy}
+        onSave={handleSaveName}
+        onCancel={() => setEditingProject(null)}
+      />
+
+      <DeleteProjectConfirmDialog
+        open={deletingProject !== null}
+        projectName={deletingProject?.name ?? ""}
+        chapterCount={deletingProject?.chapter_count}
+        busy={actionBusy}
+        onConfirm={handleConfirmDelete}
+        onCancel={() => setDeletingProject(null)}
+      />
     </div>
   );
 }

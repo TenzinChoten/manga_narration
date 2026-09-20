@@ -65,6 +65,32 @@ class Settings(BaseSettings):
         description="Comma-separated list of allowed CORS origins",
     )
 
+    # ---------------------------------------------------------------------------
+    # AI provider selection (Step 4.1+)
+    # Set these environment variables to switch from mock to a real provider.
+    # ---------------------------------------------------------------------------
+
+    ocr_provider: str = Field(
+        default="mock",
+        description="Name of the registered OCR provider (e.g. 'mock')",
+    )
+    vision_provider: str = Field(
+        default="mock",
+        description="Name of the registered vision analysis provider (e.g. 'mock')",
+    )
+    narration_provider: str = Field(
+        default="mock",
+        description="Name of the registered narration generation provider (e.g. 'mock')",
+    )
+    tts_provider: str = Field(
+        default="mock",
+        description="Name of the registered TTS provider (e.g. 'mock')",
+    )
+    video_renderer: str = Field(
+        default="mock",
+        description="Name of the registered video renderer (e.g. 'mock')",
+    )
+
     @property
     def is_production(self) -> bool:
         """Return True when running in production."""

@@ -1,0 +1,478 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.12.13, pytest-8.4.2, pluggy-1.6.0 -- /Users/choten/Documents/p/manga_narrator/.venv/bin/python3.12
+cachedir: .pytest_cache
+rootdir: /Users/choten/Documents/p/manga_narrator
+configfile: pytest.ini
+plugins: asyncio-0.26.0, anyio-4.15.1
+asyncio: mode=Mode.AUTO, asyncio_default_fixture_loop_scope=function, asyncio_default_test_loop_scope=function
+collecting ... collected 1 item
+
+tests/test_paddleocr_integration.py::test_paddleocr_real_image INFO  [alembic.runtime.migration] Context impl PostgresqlImpl.
+INFO  [alembic.runtime.migration] Will assume transactional DDL.
+
+============================================================
+Image:
+  path: storage/projects/3/chapters/2/pages/015.webp
+  width: 800
+  height: 16000
+  format: WEBP
+  size: 1,213,994 bytes
+  MIME: image/webp
+============================================================
+
+OCR blocks (43 detected in 10.88s):
+
+  [0]
+  text: "TORCHES INSTEAD"
+  confidence: 0.9999
+  normalized_box:
+    x: 0.3962
+    y: 0.0465
+    width: 0.3538
+    height: 0.0027
+
+  [1]
+  text: "OF LED LIGHTS."
+  confidence: 0.9651
+  normalized_box:
+    x: 0.4163
+    y: 0.0493
+    width: 0.3075
+    height: 0.0027
+
+  [2]
+  text: "MUSCLY BARBARIANS"
+  confidence: 1.0000
+  normalized_box:
+    x: 0.3075
+    y: 0.1355
+    width: 0.4325
+    height: 0.0032
+
+  [3]
+  text: "WHEREVER I LOOKED."
+  confidence: 0.9947
+  normalized_box:
+    x: 0.3075
+    y: 0.1388
+    width: 0.4275
+    height: 0.0025
+
+  [4]
+  text: "AND SOME"
+  confidence: 0.9998
+  normalized_box:
+    x: 0.3337
+    y: 0.2037
+    width: 0.3275
+    height: 0.0043
+
+  [5]
+  text: "WEIRD MAN GIVING"
+  confidence: 1.0000
+  normalized_box:
+    x: 0.2137
+    y: 0.2077
+    width: 0.5725
+    height: 0.0043
+
+  [6]
+  text: "A SPEECH."
+  confidence: 0.9658
+  normalized_box:
+    x: 0.3337
+    y: 0.2120
+    width: 0.3225
+    height: 0.0043
+
+  [7]
+  text: "17171"
+  confidence: 0.7371
+  normalized_box:
+    x: 0.0000
+    y: 0.2186
+    width: 0.3962
+    height: 0.0129
+
+  [8]
+  text: "17171"
+  confidence: 0.5699
+  normalized_box:
+    x: 0.5563
+    y: 0.3008
+    width: 0.4288
+    height: 0.0132
+
+  [9]
+  text: "PICKA"
+  confidence: 1.0000
+  normalized_box:
+    x: 0.3225
+    y: 0.3260
+    width: 0.3650
+    height: 0.0055
+
+  [10]
+  text: "WEAPON FIT"
+  confidence: 0.9996
+  normalized_box:
+    x: 0.1725
+    y: 0.3312
+    width: 0.6763
+    height: 0.0060
+
+  [11]
+  text: "FOR YOU!"
+  confidence: 0.9990
+  normalized_box:
+    x: 0.2288
+    y: 0.3362
+    width: 0.5587
+    height: 0.0069
+
+  [12]
+  text: "WEAPON?"
+  confidence: 0.9999
+  normalized_box:
+    x: 0.5212
+    y: 0.4045
+    width: 0.1925
+    height: 0.0027
+
+  [13]
+  text: "WHAT'S HE TALKING"
+  confidence: 0.9999
+  normalized_box:
+    x: 0.4275
+    y: 0.4070
+    width: 0.3850
+    height: 0.0025
+
+  [14]
+  text: "ABOUT?"
+  confidence: 0.9999
+  normalized_box:
+    x: 0.5312
+    y: 0.4093
+    width: 0.1713
+    height: 0.0027
+
+  [15]
+  text: "... THIS IS DEFINITELY"
+  confidence: 0.9901
+  normalized_box:
+    x: 0.1825
+    y: 0.4318
+    width: 0.3850
+    height: 0.0025
+
+  [16]
+  text: "A LANGUAGE I'VE NEVER"
+  confidence: 0.9995
+  normalized_box:
+    x: 0.1512
+    y: 0.4340
+    width: 0.4375
+    height: 0.0025
+
+  [17]
+  text: "HEARD BEFORE, SO HOW AM"
+  confidence: 0.9999
+  normalized_box:
+    x: 0.1150
+    y: 0.4363
+    width: 0.5150
+    height: 0.0025
+
+  [18]
+  text: "I UNDERSTANDING IT?"
+  confidence: 0.9788
+  normalized_box:
+    x: 0.1613
+    y: 0.4382
+    width: 0.4113
+    height: 0.0025
+
+  [19]
+  text: "WHY AM"
+  confidence: 0.9213
+  normalized_box:
+    x: 0.6100
+    y: 0.5065
+    width: 0.1875
+    height: 0.0027
+
+  [20]
+  text: "I HERE IN THE"
+  confidence: 0.9564
+  normalized_box:
+    x: 0.5475
+    y: 0.5092
+    width: 0.3125
+    height: 0.0027
+
+  [21]
+  text: "FIRST PLACE?"
+  confidence: 0.9999
+  normalized_box:
+    x: 0.5525
+    y: 0.5118
+    width: 0.2963
+    height: 0.0027
+
+  [22]
+  text: "NO! LET'S"
+  confidence: 0.9901
+  normalized_box:
+    x: 0.3075
+    y: 0.5513
+    width: 0.3900
+    height: 0.0053
+
+  [23]
+  text: "CALM DOWN."
+  confidence: 0.9717
+  normalized_box:
+    x: 0.2600
+    y: 0.5570
+    width: 0.4738
+    height: 0.0045
+
+  [24]
+  text: "HAA"
+  confidence: 0.9995
+  normalized_box:
+    x: 0.7550
+    y: 0.6282
+    width: 0.2037
+    height: 0.0089
+
+  [25]
+  text: "IF THIS WAS"
+  confidence: 0.9537
+  normalized_box:
+    x: 0.1975
+    y: 0.6610
+    width: 0.2812
+    height: 0.0027
+
+  [26]
+  text: "THE INTRODUCTION"
+  confidence: 1.0000
+  normalized_box:
+    x: 0.1200
+    y: 0.6635
+    width: 0.4425
+    height: 0.0032
+
+  [27]
+  text: "TO A VERY DIFFICULT"
+  confidence: 0.9999
+  normalized_box:
+    x: 0.0988
+    y: 0.6663
+    width: 0.4738
+    height: 0.0032
+
+  [28]
+  text: "GAME,"
+  confidence: 0.9998
+  normalized_box:
+    x: 0.2600
+    y: 0.6695
+    width: 0.1512
+    height: 0.0027
+
+  [29]
+  text: "THEN WHAT AM"
+  confidence: 1.0000
+  normalized_box:
+    x: 0.4275
+    y: 0.6805
+    width: 0.3325
+    height: 0.0027
+
+  [30]
+  text: "I SUPPOSED TO DO"
+  confidence: 0.9930
+  normalized_box:
+    x: 0.3600
+    y: 0.6830
+    width: 0.4625
+    height: 0.0032
+
+  [31]
+  text: "RIGHT NOW?"
+  confidence: 0.9996
+  normalized_box:
+    x: 0.4425
+    y: 0.6860
+    width: 0.2975
+    height: 0.0027
+
+  [32]
+  text: "UNDERSTAND THE"
+  confidence: 0.9987
+  normalized_box:
+    x: 0.3025
+    y: 0.7210
+    width: 0.3850
+    height: 0.0025
+
+  [33]
+  text: "SITUATION AND GATHER"
+  confidence: 0.9878
+  normalized_box:
+    x: 0.2387
+    y: 0.7235
+    width: 0.5112
+    height: 0.0030
+
+  [34]
+  text: "INFORMATION."
+  confidence: 0.9999
+  normalized_box:
+    x: 0.3387
+    y: 0.7265
+    width: 0.3075
+    height: 0.0027
+
+  [35]
+  text: "MY BODY"
+  confidence: 0.9946
+  normalized_box:
+    x: 0.3800
+    y: 0.8035
+    width: 0.2600
+    height: 0.0027
+
+  [36]
+  text: "SEEMS OKA-"
+  confidence: 0.9995
+  normalized_box:
+    x: 0.3275
+    y: 0.8070
+    width: 0.3600
+    height: 0.0027
+
+  [37]
+  text: "...HUH?"
+  confidence: 0.9907
+  normalized_box:
+    x: 0.6512
+    y: 0.8157
+    width: 0.2137
+    height: 0.0037
+
+  [38]
+  text: "ROUGH HANDS,"
+  confidence: 0.9660
+  normalized_box:
+    x: 0.1462
+    y: 0.9255
+    width: 0.3225
+    height: 0.0035
+
+  [39]
+  text: "TOUGH MUSCLES"
+  confidence: 0.9986
+  normalized_box:
+    x: 0.1300
+    y: 0.9285
+    width: 0.3600
+    height: 0.0035
+
+  [40]
+  text: "AND TATTOOS."
+  confidence: 0.9995
+  normalized_box:
+    x: 0.1512
+    y: 0.9315
+    width: 0.3225
+    height: 0.0035
+
+  [41]
+  text: "THIS FREELY-"
+  confidence: 0.9999
+  normalized_box:
+    x: 0.5525
+    y: 0.9750
+    width: 0.3325
+    height: 0.0035
+
+  [42]
+  text: "MOVING..."
+  confidence: 0.9971
+  normalized_box:
+    x: 0.5713
+    y: 0.9777
+    width: 0.2913
+    height: 0.0051
+
+full_text (557 chars):
+----------------------------------------
+TORCHES INSTEAD
+OF LED LIGHTS.
+MUSCLY BARBARIANS
+WHEREVER I LOOKED.
+AND SOME
+WEIRD MAN GIVING
+A SPEECH.
+17171
+17171
+PICKA
+WEAPON FIT
+FOR YOU!
+WEAPON?
+WHAT'S HE TALKING
+ABOUT?
+... THIS IS DEFINITELY
+A LANGUAGE I'VE NEVER
+HEARD BEFORE, SO HOW AM
+I UNDERSTANDING IT?
+WHY AM
+I HERE IN THE
+FIRST PLACE?
+NO! LET'S
+CALM DOWN.
+HAA
+IF THIS WAS
+THE INTRODUCTION
+TO A VERY DIFFICULT
+GAME,
+THEN WHAT AM
+I SUPPOSED TO DO
+RIGHT NOW?
+UNDERSTAND THE
+SITUATION AND GATHER
+INFORMATION.
+MY BODY
+SEEMS OKA-
+...HUH?
+ROUGH HANDS,
+TOUGH MUSCLES
+AND TATTOOS.
+THIS FREELY-
+MOVING...
+============================================================
+PASSED
+
+=============================== warnings summary ===============================
+.venv/lib/python3.12/site-packages/fastapi/testclient.py:1
+  /Users/choten/Documents/p/manga_narrator/.venv/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+.venv/lib/python3.12/site-packages/starlette/testclient.py:53
+  /Users/choten/Documents/p/manga_narrator/.venv/lib/python3.12/site-packages/starlette/testclient.py:53: DeprecationWarning: The anyio.abc.BlockingPortal alias is deprecated, use anyio.from_thread.BlockingPortal instead.
+    _PortalFactoryType = Callable[[], AbstractContextManager[anyio.abc.BlockingPortal]]
+
+tests/test_paddleocr_integration.py::test_paddleocr_real_image
+  /Users/choten/Documents/p/manga_narrator/.venv/lib/python3.12/site-packages/alembic/config.py:604: DeprecationWarning: No path_separator found in configuration; falling back to legacy splitting on spaces, commas, and colons for prepend_sys_path.  Consider adding path_separator=os to Alembic config.
+    util.warn_deprecated(
+
+tests/test_paddleocr_integration.py::test_paddleocr_real_image
+  /Users/choten/Documents/p/manga_narrator/.venv/lib/python3.12/site-packages/paddle/utils/cpp_extension/extension_utils.py:718: UserWarning: No ccache found. Please be aware that recompiling all source files may be required. You can download and install ccache from: https://github.com/ccache/ccache/blob/master/doc/INSTALL.md
+    warnings.warn(warning_message)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 1 passed, 4 warnings in 11.91s ========================

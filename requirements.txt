@@ -15,6 +15,13 @@ python-multipart>=0.0.20,<1.0.0
 # Image validation
 Pillow>=11.0.0,<12.0.0
 
+# OCR (local, CPU — English manga/manhua)
+# PaddlePaddle must be installed from the Paddle index before paddleocr:
+#   pip install paddlepaddle==3.2.0 -i https://www.paddlepaddle.org.cn/packages/stable/cpu/
+# Models are downloaded to ~/.paddleocr/ on first use; no API key required.
+paddlepaddle==3.2.0
+paddleocr>=3.7.0,<4.0.0
+
 # Testing
 pytest>=8.3.0,<9.0.0
 pytest-asyncio>=0.24.0,<1.0.0
